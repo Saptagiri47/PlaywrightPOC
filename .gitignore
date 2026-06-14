@@ -1,0 +1,48 @@
+# Build results
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+
+# Visual Studio
+.vs/
+.vscode/
+*.user
+*.userprefs
+*.sln.iml
+
+# NuGet
+packages/
+*.nupkg
+*.nuspec
+.nuget/
+
+# Test results
+TestResults/
+*.trx
+
+# Playwright
+.playwright/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# Local environment
+appsettings.local.json
+.env
+.env.local
+
+# Logs
+logs/
+*.log
